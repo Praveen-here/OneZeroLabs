@@ -1,14 +1,23 @@
-/* Header Styles */
+/* Header Styles - Fantasy.co Inspired */
 .header {
     position: fixed;
     top: 0;
     left: 0;
     right: 0;
     z-index: 9999; /* Always stay above all other elements */
-    background: rgba(0, 0, 0, 0.1);
-    backdrop-filter: blur(10px);
-    -webkit-backdrop-filter: blur(10px);
+    background: rgba(10, 10, 10, 0.6);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.header.scrolled {
+    background: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(30px) saturate(180%);
+    -webkit-backdrop-filter: blur(30px) saturate(180%);
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 }
 
 .header-container {
@@ -43,51 +52,62 @@
 
 .logo h1 {
     font-size: 1.125rem;
-    font-weight: 400;
+    font-weight: 500;
     color: white;
     margin: 0;
     transition: all 0.3s ease;
+    letter-spacing: -0.01em;
+}
+
+.logo h1:hover {
+    color: rgba(139, 92, 246, 0.9);
 }
 
 .trademark {
     color: white;
+    font-weight: 400;
 }
 
-/* Menu Button */
+/* Menu Button - Enhanced */
 .menu-section {
     display: flex;
     align-items: center;
 }
 
 .menu-btn {
-    background: #37415196;
+    background: rgba(139, 92, 246, 0.1);
     color: white;
-    padding: 0.5rem 1rem;
-    border: none;
-    border-radius: 0.5rem;
+    padding: 0.625rem 1.25rem;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+    border-radius: 30px;
     font-size: 0.875rem;
     font-weight: 500;
     cursor: pointer;
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     font-family: inherit;
+    letter-spacing: 0.02em;
 }
 
 .menu-btn.menu-open {
-    background: #37415196 !important;
+    background: rgba(139, 92, 246, 0.2) !important;
+    border-color: rgba(139, 92, 246, 0.4) !important;
     color: white !important;
 }
 
 .menu-btn:hover {
-    background: #4b5563;
+    background: rgba(139, 92, 246, 0.2);
+    border-color: rgba(139, 92, 246, 0.4);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
 }
 
 .menu-btn.menu-open:hover {
-    background: #4b5563 !important;
+    background: rgba(139, 92, 246, 0.3) !important;
 }
 
 .menu-btn:focus {
     outline: none;
-    box-shadow: none;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.3);
 }
 
 /* Menu Overlay Styles */
